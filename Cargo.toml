@@ -1,0 +1,15 @@
+[package]
+name = "rust-basic-minimalist"
+version = "0.1.0"
+edition = "2021"
+description = "Catatan & cheatsheet belajar Rust, mengikuti alur https://roadmap.sh/rust"
+
+# Tidak ada dependency eksternal: semua materi cukup pakai standard library (std),
+# supaya bisa langsung dijalankan tanpa download crate.
+# Materi ecosystem (tokio, serde, axum, dll) dijelaskan di 38_ecosystem_libraries.rs
+[dependencies]
+
+# Tiap file di src/bin/ adalah 1 program terpisah:
+#   cargo run --bin 01_intro_hello_world
+# Tiap file di examples/ adalah latihan / tantangan:
+#   cargo run --example tantangan_01_fizzbuzz
